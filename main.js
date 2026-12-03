@@ -1,8 +1,8 @@
-import { BASES } from './bases.js?v=2';
-import { TOPPINGS } from './toppings.js?v=2';
-import { RECIPES } from './recipes.js?v=2';
-import { state, resetBowl } from './state.js?v=2';
-import { updateUI, renderToppings, renderDex } from './ui.js?v=2';
+import { BASES } from './bases.js';
+import { TOPPINGS } from './toppings.js';
+import { RECIPES } from './recipes.js';
+import { state, resetBowl } from './state.js';
+import { updateUI, renderToppings, renderDex } from './ui.js';
 
 function init() {
   const baseList = document.getElementById('base-list');
