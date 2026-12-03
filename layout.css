@@ -1,7 +1,17 @@
-#app { display: flex; flex-direction: column; height: 100%; max-width: 480px; margin: 0 auto; }
-#top-bar { display: flex; justify-content: space-between; padding: 16px; background: #fff; font-weight: bold; font-size: 16px; }
+#app { display: flex; flex-direction: column; height: 100%; max-width: 480px; margin: 0 auto; position: relative; }
+#top-bar { display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; background: #fff; font-weight: bold; font-size: 16px; border-bottom: 1px solid #e2e8f0; }
 #work-area { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; }
-#status-text { font-size: 15px; color: #333; height: 20px; }
-#action-buttons { display: flex; gap: 8px; }
-#controls { background: #fff; padding: 16px; display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #ddd; }
-.tab-group { display: flex; gap: 8px; overflow-x: auto; }
+#status-text { font-size: 15px; font-weight: bold; color: #334155; height: 22px; }
+#action-buttons { display: flex; gap: 10px; }
+#controls { background: #fff; padding: 14px; display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #e2e8f0; }
+.control-section { display: flex; flex-direction: column; gap: 6px; }
+.label { font-size: 12px; font-weight: bold; color: #64748b; }
+.tab-group { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; }
+.tab-group button { flex-shrink: 0; border: 1px solid #cbd5e1; }
+
+#dex-modal { position: fixed; inset: 0; background: rgba(0,0,0,0.5); display: flex; align-items: center; justify-content: center; z-index: 100; padding: 20px; }
+#dex-content { background: #fff; width: 100%; max-width: 400px; max-height: 80%; border-radius: 12px; display: flex; flex-direction: column; overflow: hidden; }
+#dex-header { display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; border-bottom: 1px solid #e2e8f0; font-weight: bold; }
+#dex-list { padding: 12px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; }
+.dex-item { padding: 10px; border-radius: 8px; background: #f8fafc; border: 1px solid #e2e8f0; font-size: 13px; display: flex; justify-content: space-between; }
+.dex-item.unlocked { background: #eff6ff; border-color: #93c5fd; font-weight: bold; }
