@@ -1,1 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>슬라임 랩</title>
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="layout.css">
+  <link rel="stylesheet" href="slime.css">
+</head>
+<body>
+  <div id="app">
+    <header id="top-bar">
+      <span id="gold-display">골드: 100G</span>
+      <span id="dex-count">도감: 0/4</span>
+    </header>
 
+    <main id="work-area">
+      <div id="bowl">
+        <div id="slime-body"></div>
+      </div>
+      <p id="status-text">베이스와 토핑을 선택하세요</p>
+      <div id="action-buttons">
+        <button id="btn-mix">반죽하기 (0/5)</button>
+        <button id="btn-sell" disabled>판매하기</button>
+        <button id="btn-reset">비우기</button>
+      </div>
+    </main>
+
+    <section id="controls">
+      <div class="tab-group" id="base-list"></div>
+      <div class="tab-group" id="topping-list"></div>
+    </section>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
